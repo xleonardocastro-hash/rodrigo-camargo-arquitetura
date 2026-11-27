@@ -33,28 +33,54 @@
 <section class="services" id="servicos">
   <div class="wrap">
     <p class="label">Serviços</p><h2>Da casa <em>à paisagem.</em></h2>
-    <div class="service-grid">
+    </div>
+  <div class="service-scroll">
+    <div class="service-sticky">
+      <div class="service-viewport" tabindex="0" role="region" aria-label="Galeria de serviços">
+        <div class="service-grid">
       <article><img src="assets/fachada.webp" alt="Estudo visual de uma fachada contemporânea" loading="lazy"><h3>Projetos de arquitetura</h3><p>Residências, espaços comerciais e áreas de lazer planejados para a rotina de quem vai usar cada ambiente.</p></article>
       <article><img src="assets/piscina.webp" alt="Imagem conceitual de uma piscina natural cercada por pedras e vegetação" loading="lazy"><h3>Piscinas naturais e lagos ornamentais</h3><p>Projeto, paisagismo e execução para integrar a água ao seu espaço.</p><a href="#piscinas">Conheça as etapas</a></article>
       <article><img src="assets/maquete.webp" alt="Maquete ilustrativa de uma residência" loading="lazy"><h3>Gerenciamento de obras</h3><p>Coordenação dos projetos complementares e acompanhamento da execução conforme o escopo contratado.</p></article>
+        </div>
+      </div>
+      <div class="wrap rail-controls" aria-label="Controles da galeria">
+        <div class="rail-indicator" aria-hidden="true"><span></span></div>
+        <button type="button" data-direction="-1" aria-label="Serviço anterior">Anterior</button>
+        <button type="button" data-direction="1" aria-label="Próximo serviço">Próximo</button>
+      </div>
     </div>
   </div>
 </section>
 <section class="wrap process" id="processo">
   <p class="label">Processo de arquitetura</p><h2>Do primeiro traço <em>à obra.</em></h2>
+  <div class="comparison">
+    <div class="comparison-view">
+      <img src="assets/fachada.webp" alt="Visualização da fachada acabada, com pedra clara e painéis de madeira" loading="lazy">
+      <img class="comparison-sketch" src="assets/croqui.webp" alt="Croqui a grafite da mesma fachada" loading="lazy">
+      <span class="comparison-divider" aria-hidden="true"><span>‹ ›</span></span>
+      <input id="comparacao" type="range" min="0" max="100" value="55" aria-label="Percentual da imagem que mostra o croqui">
+    </div>
+    <div class="comparison-labels"><span>Croqui</span><span>Visualização final</span></div>
+  </div>
   <div class="sequence">
     <figure><img src="assets/planta.webp" alt="Planta arquitetônica esquemática com mobiliário" loading="lazy"><figcaption>Planta baixa</figcaption></figure>
     <figure><img src="assets/maquete.webp" alt="Maquete tridimensional com interiores em corte" loading="lazy"><figcaption>Maquete 3D</figcaption></figure>
     <figure><img src="assets/fachada.webp" alt="Visualização conceitual da casa pronta" loading="lazy"><figcaption>Visualização final</figcaption></figure>
   </div>
   <p class="image-note">Imagens ilustrativas do processo.</p>
-  <div class="steps">
+  <div class="stage-layout">
+    <div class="stage-intro">
+      <h3>Seis etapas, da conversa<br> <em>ao acompanhamento.</em></h3>
+      <p>Veja como cada decisão é desenvolvida, apresentada e alinhada com você.</p>
+    </div>
+    <div class="steps">
     <details open><summary><span>01</span> Conversa inicial</summary><p>Em uma breve entrevista, conversamos sobre suas necessidades. Apresento trabalhos e referências para entender o que faz sentido para o projeto.</p></details>
     <details><summary><span>02</span> Esboços e planta humanizada</summary><p>Organizo as informações e apresento um orçamento prévio. Com a aprovação, faço uma visita ao local ou solicito o levantamento topográfico. Estudo o relevo, a insolação e os ventos predominantes em rascunhos à mão livre. Depois, apresento a planta humanizada com sugestões de mobiliário, jardins e caminhos para decidirmos juntos os ajustes.</p></details>
     <details><summary><span>03</span> Maquete 3D</summary><p>Transformo a planta em uma maquete digital. É o momento de visualizar os volumes e experimentar acabamentos e texturas que dão identidade ao projeto.</p></details>
     <details><summary><span>04</span> Aprovações e projeto executivo</summary><p>Após a aprovação da maquete, preparo a documentação para a prefeitura e demais órgãos competentes. Em parceria com especialistas, desenvolvo e compatibilizo os projetos estrutural, hidráulico e elétrico para reduzir retrabalho.</p></details>
     <details><summary><span>05</span> Entrega do projeto</summary><p>Você recebe o projeto aprovado e organizado para guardar, com cópias para o profissional responsável pela execução da obra.</p></details>
     <details><summary><span>06</span> Acompanhamento da obra</summary><p>O acompanhamento da execução é opcional. O escopo e o valor são apresentados no orçamento prévio.</p></details>
+    </div>
   </div>
 </section>
 <section class="pool" id="piscinas">
