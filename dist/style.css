@@ -18,14 +18,7 @@ main section{scroll-margin-top:24px}h2{font-size:clamp(3.15rem,6.25vw,6.9rem)}h2
 
 h2{font-size:clamp(2.8rem,5.5vw,6rem);line-height:1;letter-spacing:-.068em}
 h3{line-height:1.12;letter-spacing:-.043em}
-h1 em,h2 em,h3 em{font-style:normal}.faq{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6.5vw,104px)}.faq summary{font-weight:500}.faq{padding-block:clamp(65px,8vw,125px);align-items:center}
-.faq{align-items:start;border-bottom:1px solid var(--line)}
-.faq details{border-bottom:1px solid var(--line)}
-.faq details:first-child{border-top:1px solid var(--line)}
-.faq details p{margin-left:0}
-
-@media(max-width:680px){.faq{grid-template-columns:1fr}
-}
+h1 em,h2 em,h3 em{font-style:normal}
 
 .site-footer{
   background:var(--deep);
