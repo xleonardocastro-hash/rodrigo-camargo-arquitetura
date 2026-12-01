@@ -11,7 +11,6 @@ main section{scroll-margin-top:24px}h2{font-size:clamp(3.15rem,6.25vw,6.9rem)}h2
 @media(max-width:900px){.wrap{width:calc(100% - 64px)}}
 @media(max-width:680px){.wrap{width:calc(100% - 36px)}.contact{grid-template-columns:1fr}.contact form{padding:17px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-@keyframes hero-enter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 
 
 
@@ -289,10 +288,6 @@ h1 em,h2 em,h3 em{font-style:normal}
   .hero-copy h1{font-size:clamp(2.2rem,8.3vw,3.15rem)}
   .hero-details{align-items:flex-start;flex-direction:column;gap:17px}
   .hero-facts>div{flex-direction:column;align-items:flex-start;gap:8px;padding:19px 8px 15px}
-}
-@media(prefers-reduced-motion:no-preference){
-  .hero-copy h1,.hero-details{animation:hero-enter .8s cubic-bezier(.2,.6,.3,1) both}
-  .hero-details{animation-delay:.12s}
 }
 
 /* Portfolio and studio */
@@ -605,4 +600,14 @@ main h2{
   background:#e6d8ac;
   font-size:1.35rem;
   letter-spacing:0;
+}
+
+.text-reveal-content{
+  display:block;
+  transform-origin:left center;
+}
+.text-reveal-word{display:inline-block}
+@media(prefers-reduced-motion:reduce){
+  .text-reveal-content{rotate:none!important}
+  .text-reveal-word{opacity:1!important;filter:none!important}
 }
