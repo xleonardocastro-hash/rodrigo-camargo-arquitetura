@@ -37,7 +37,58 @@ document.querySelector('#briefing').addEventListener('submit', event => {
 
 const hero = document.querySelector('.hero');
 const motion = matchMedia('(prefers-reduced-motion: no-preference)');
+const mobileGallery = matchMedia('(max-width: 720px) and (min-height: 400px) and (prefers-reduced-motion: no-preference)');
+const gallery = document.querySelector('.portfolio-scroll');
+const galleryStrip = gallery.querySelector('.portfolio-strip');
+const methodSteps = document.querySelector('.method-steps');
+const steps = Array.from(methodSteps.children);
 let frame = 0;
+let galleryTravel = 0;
+let galleryTop = 0;
+let activeStep = -1;
+
+function measureGallery() {
+  gallery.classList.toggle('is-scroll-gallery', mobileGallery.matches);
+  if (mobileGallery.matches) {
+    galleryTravel = galleryStrip.scrollWidth - galleryStrip.clientWidth;
+    gallery.style.setProperty('--gallery-height', galleryStrip.offsetHeight + 'px');
+    gallery.style.setProperty('--gallery-travel', galleryTravel + 'px');
+    galleryTop = parseFloat(getComputedStyle(galleryStrip).top);
+  } else {
+    galleryTravel = 0;
+  }
+  requestMotionFrame();
+}
+
+function updateGallery() {
+  if (!galleryTravel) return;
+  const target = Math.min(galleryTravel, Math.max(0, galleryTop - gallery.getBoundingClientRect().top));
+  if (Math.abs(galleryStrip.scrollLeft - target) > 0.6) galleryStrip.scrollLeft = target;
+}
+
+function updateMethod() {
+  const tops = steps.map(step => step.getBoundingClientRect().top);
+  const readingPoint = window.innerHeight * 0.55;
+  const length = tops.at(-1) - tops[0];
+  const progress = Math.min(length, Math.max(0, readingPoint - tops[0]));
+  methodSteps.style.setProperty('--method-length', length + 'px');
+  methodSteps.style.setProperty('--method-progress', progress + 'px');
+  const current = tops.findLastIndex(top => top <= readingPoint);
+  if (activeStep === current) return;
+  activeStep = current;
+  steps.forEach((step, index) => {
+    step.classList.toggle('is-past', index < current);
+    if (index === current) step.setAttribute('aria-current', 'step');
+    else step.removeAttribute('aria-current');
+  });
+}
+
+galleryStrip.addEventListener('focusin', event => {
+  if (!galleryTravel || !event.target.matches('.portfolio-tile:focus-visible')) return;
+  const index = Array.from(galleryStrip.children).indexOf(event.target);
+  const start = window.scrollY + gallery.getBoundingClientRect().top - galleryTop;
+  window.scrollTo({ top: start + index * galleryStrip.clientWidth, behavior: 'instant' });
+});
 
 function renderMotion() {
   frame = 0;
@@ -50,6 +101,8 @@ function renderMotion() {
     hero.style.removeProperty('--hero-offset');
     hero.style.removeProperty('--hero-scale');
   }
+  updateGallery();
+  updateMethod();
 }
 
 function requestMotionFrame() {
@@ -58,4 +111,6 @@ function requestMotionFrame() {
 
 window.addEventListener('scroll', requestMotionFrame, { passive: true });
 motion.addEventListener('change', requestMotionFrame);
-requestMotionFrame();
+mobileGallery.addEventListener('change', measureGallery);
+window.addEventListener('resize', measureGallery);
+measureGallery();
