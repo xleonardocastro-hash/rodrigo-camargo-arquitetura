@@ -611,3 +611,15 @@ main h2{
   .text-reveal-content{rotate:none!important}
   .text-reveal-word{opacity:1!important;filter:none!important}
 }
+
+.hero-count{
+  position:relative;
+  display:inline-block;
+  font-variant-numeric:tabular-nums;
+}
+.hero-count-live{position:absolute;inset:0}
+.hero-count.is-counting .hero-count-final{opacity:0}
+@media(prefers-reduced-motion:reduce){
+  .hero-count.is-counting .hero-count-final{opacity:1}
+  .hero-count-live{display:none}
+}
