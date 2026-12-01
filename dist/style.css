@@ -651,3 +651,44 @@ main h2{
   height:2px;
   background:currentColor;
 }
+
+@keyframes image-open{
+  from{clip-path:inset(35% 47%)}
+  to{clip-path:inset(0)}
+}
+@keyframes image-rise{
+  from{clip-path:inset(100% 0 0);transform:translateY(52px)}
+  to{clip-path:inset(0);transform:translateY(0)}
+}
+
+@media(prefers-reduced-motion:no-preference){
+  main img.image-reveal-waiting{clip-path:inset(35% 47%)}
+  main .feedback>img.image-reveal-waiting{clip-path:inset(100% 0 0)}
+  main img.image-reveal-visible{animation:image-open .7s cubic-bezier(.22,.62,.32,1) both}
+  main .feedback>img.image-reveal-visible{animation:image-rise .85s cubic-bezier(.22,.62,.32,1) both}
+
+  @supports (animation-timeline:view()) and (animation-range:entry 0% entry 72%){
+    main img{
+      animation-name:image-open;
+      animation-duration:auto;
+      animation-timing-function:cubic-bezier(.22,.62,.32,1);
+      animation-fill-mode:both;
+      animation-timeline:view();
+      animation-range:entry 0% entry 72%;
+    }
+    main .feedback>img{
+      animation-name:image-rise;
+      animation-range:entry 0% entry 85%;
+    }
+  }
+
+  .feature-copy h3,.feature-copy .site-button{
+    transition:transform .28s cubic-bezier(.22,.62,.32,1);
+  }
+  .feature-card:focus-within .feature-copy h3,
+  .feature-copy .site-button:focus-visible{transform:scale(1.045)}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .feature-card:hover .feature-copy h3,
+  .feature-card:hover .feature-copy .site-button{transform:scale(1.045)}
+}
