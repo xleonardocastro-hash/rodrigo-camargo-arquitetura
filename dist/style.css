@@ -352,8 +352,8 @@ main h2{
 .portfolio-tile:hover img,.portfolio-tile:focus-visible img{transform:scale(1.045)}
 .portfolio-tile:focus-visible{outline-offset:-5px}
 .portfolio-tile h3{margin:0 0 8px;font-size:clamp(1.37rem,2.35vw,2.45rem)}
-.portfolio-tile span{font-size:.875rem;font-weight:500}
-.portfolio-tile:hover span{text-decoration:underline;text-underline-offset:4px}
+.portfolio-tile > div > span{font-size:.875rem;font-weight:500}
+.portfolio-tile:hover > div > span{text-decoration:underline;text-underline-offset:4px}
 .scope{padding-block:var(--section-space)}
 .section-rule{display:flex;align-items:center;gap:clamp(20px,6vw,100px)}
 .section-rule::after{content:"";flex:1;border-top:1px solid #9fb1aa}
