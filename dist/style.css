@@ -654,32 +654,32 @@ main h2{
 }
 
 @keyframes image-open{
-  from{clip-path:inset(4% 9%)}
+  from{clip-path:inset(35% 47%)}
   to{clip-path:inset(0)}
 }
 @keyframes image-rise{
-  from{clip-path:inset(14% 0 0);transform:translateY(22px)}
+  from{clip-path:inset(100% 0 0);transform:translateY(52px)}
   to{clip-path:inset(0);transform:translateY(0)}
 }
 
 @media(prefers-reduced-motion:no-preference){
-  main img.image-reveal-waiting{clip-path:inset(4% 9%)}
-  main .feedback>img.image-reveal-waiting{clip-path:inset(14% 0 0)}
-  main img.image-reveal-visible{animation:image-open .55s cubic-bezier(.22,.62,.32,1) both}
-  main .feedback>img.image-reveal-visible{animation:image-rise .65s cubic-bezier(.22,.62,.32,1) both}
+  main img.image-reveal-waiting{clip-path:inset(35% 47%)}
+  main .feedback>img.image-reveal-waiting{clip-path:inset(100% 0 0)}
+  main img.image-reveal-visible{animation:image-open .7s cubic-bezier(.22,.62,.32,1) both}
+  main .feedback>img.image-reveal-visible{animation:image-rise .85s cubic-bezier(.22,.62,.32,1) both}
 
-  @supports (animation-timeline:view(block 0% -6%)) and (animation-range:entry 0% entry 52%){
+  @supports (animation-timeline:view(block 0% 33%)) and (animation-range:entry 0% entry 72%){
     main img:not(:where(.portfolio-tile img)){
       animation-name:image-open;
       animation-duration:auto;
       animation-timing-function:cubic-bezier(.22,.62,.32,1);
       animation-fill-mode:both;
-      animation-timeline:view(block 0% -6%);
-      animation-range:entry 0% entry 52%;
+      animation-timeline:view(block 0% 33%);
+      animation-range:entry 0% entry 72%;
     }
     main .feedback>img{
       animation-name:image-rise;
-      animation-range:entry 0% entry 58%;
+      animation-range:entry 0% entry 85%;
     }
   }
 
