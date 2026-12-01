@@ -11,20 +11,35 @@
 </head>
 <body>
 <header class="hero" id="inicio">
-  <img class="hero-image" src="assets/casa-entardecer.webp" alt="" fetchpriority="high">
-  <div class="top wrap">
-    <a class="brand" href="#inicio" aria-label="Rodrigo Camargo, início"><span class="mark" aria-hidden="true"></span><span>Rodrigo Camargo<small>Arquitetura &amp; Urbanismo</small></span></a>
-    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-    <nav id="nav" aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#processo">Processo</a><a href="#estudio">Estúdio</a><a href="#perguntas">Perguntas</a><a class="mobile-contact" href="#contato">Inicie seu projeto</a></nav>
-    <a class="pill top-cta" href="#contato">Inicie seu projeto</a>
+  <div class="hero-header">
+    <div class="hero-inner hero-nav-row">
+      <a class="hero-wordmark" href="#inicio" aria-label="Rodrigo Camargo, início">Rodrigo Camargo</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="hero-nav" aria-label="Navegação principal">
+        <a href="#inicio">Página inicial</a>
+        <a href="#projetos">Arquitetura</a>
+        <a href="#piscinas">Piscinas naturais</a>
+        <a href="#estudio">Estúdio</a>
+      </nav>
+    </div>
   </div>
-  <div class="hero-copy wrap">
-    <p class="label">Arquitetura • Lazer • Natureza</p>
-    <h1>Arquitetura para<br><em>o seu jeito de viver.</em></h1>
-    <p class="lead">Espaços que traduzem quem você é e se conectam com a natureza.</p>
-    <a class="pill light" href="#croqui">Conheça o processo</a>
+  <div class="hero-stage">
+    <img class="hero-image" src="assets/casa-entardecer.webp" alt="" fetchpriority="high" width="1672" height="941">
+    <div class="hero-inner hero-copy">
+      <h1>Arquitetura para<br>o seu jeito de viver.</h1>
+      <div class="hero-details">
+        <p>Projetos que traduzem quem você é e integram arquitetura, lazer e natureza ao seu dia a dia.</p>
+        <a class="hero-contact" href="#contato">Vamos conversar <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
   </div>
-  <div class="hero-foot wrap"><span>ESTUDO VISUAL DE ARQUITETURA RESIDENCIAL</span><a href="#sobre" class="down" aria-label="Ir para a apresentação"></a></div>
+  <div class="hero-summary">
+    <dl class="hero-inner hero-facts">
+      <div><dt>17</dt><dd>anos de atuação em arquitetura e urbanismo</dd></div>
+      <div><dt>3</dt><dd>áreas de serviço, do projeto à execução</dd></div>
+      <div><dt>6</dt><dd>etapas no processo de arquitetura</dd></div>
+    </dl>
+  </div>
 </header>
 <main>
 <section class="wrap intro" id="sobre">
