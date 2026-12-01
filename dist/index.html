@@ -12,8 +12,7 @@
 <body>
 <header class="hero" id="inicio">
   <div class="hero-header">
-    <div class="hero-inner hero-nav-row">
-      <a class="hero-wordmark" href="#inicio" aria-label="Rodrigo Camargo, início">Rodrigo Camargo</a>
+    <div class="wrap hero-nav-row">
       <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav id="nav" class="hero-nav" aria-label="Navegação principal">
         <a href="#inicio">Página inicial</a>
@@ -83,15 +82,27 @@
   <div class="feature-grid">
     <article class="feature-card" id="destaque-residencia">
       <img src="assets/destaque-casa-ville-de-france.webp" alt="Fachada da Casa Ville de France" loading="lazy">
-      <div><h3>Casa Ville de France</h3><p>Uma casa elegante, funcional e acolhedora.</p><a class="text-action" href="#processo">Conhecer o método</a></div>
+      <div class="feature-copy">
+        <span class="feature-tag">Destaque</span>
+        <h3>Casa Ville de France</h3>
+        <a class="feature-link" href="#processo" aria-label="Ver mais: conhecer o método">Ver mais <span class="feature-arrow" aria-hidden="true"></span></a>
+      </div>
     </article>
     <article class="feature-card" id="destaque-piscina">
       <img src="assets/destaque-piscina-cristalina.webp" alt="Piscina natural de água cristalina em jardim tropical" loading="lazy">
-      <div><h3>Água integrada ao jardim</h3><p>Pedras e vegetação desenham a transição entre a água e a paisagem.</p><a class="text-action" href="#servico-piscinas">Conhecer o serviço</a></div>
+      <div class="feature-copy">
+        <span class="feature-tag">Destaque</span>
+        <h3>Água integrada ao jardim</h3>
+        <a class="feature-link" href="#servico-piscinas" aria-label="Ver mais: conhecer o serviço">Ver mais <span class="feature-arrow" aria-hidden="true"></span></a>
+      </div>
     </article>
     <article class="feature-card" id="destaque-lazer">
       <img src="assets/destaque-area-gourmet.webp" alt="Área gourmet envidraçada à beira da piscina" loading="lazy">
-      <div><h3>área gourmet, piscina e bem-estar</h3><p>Um espaço pensado para viver e aproveitar.</p><a class="text-action" href="#contato">Planejar um espaço de lazer</a></div>
+      <div class="feature-copy">
+        <span class="feature-tag">Destaque</span>
+        <h3>área gourmet, piscina e bem-estar</h3>
+        <a class="feature-link" href="#contato" aria-label="Ver mais: planejar um espaço de lazer">Ver mais <span class="feature-arrow" aria-hidden="true"></span></a>
+      </div>
     </article>
   </div>
 </section>
