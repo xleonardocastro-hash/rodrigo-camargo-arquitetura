@@ -552,6 +552,15 @@ main h2{
   gap:clamp(12px,1.5vw,24px);
   margin:clamp(42px,6vw,92px) 0 32px;
 }
+@media(min-width:681px){
+  .project-gallery-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.project-photo{
+  height:auto;
+  aspect-ratio:4 / 5;
+  border:1px solid var(--line);
+  background:#eff4f1;
+}
 .project-frame{
   aspect-ratio:4 / 3;
   border:1px solid #b9cdc4;
