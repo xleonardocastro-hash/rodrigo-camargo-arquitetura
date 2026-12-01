@@ -61,8 +61,3 @@ function requestMotionFrame() {
 window.addEventListener('scroll', requestMotionFrame, { passive: true });
 motion.addEventListener('change', requestMotionFrame);
 requestMotionFrame();
-
-const comparison = document.querySelector('#comparacao');
-comparison.addEventListener('input', () => {
-  comparison.parentElement.style.setProperty('--split', comparison.value + '%');
-});
