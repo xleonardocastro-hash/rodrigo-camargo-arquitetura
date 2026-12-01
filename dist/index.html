@@ -13,13 +13,16 @@
 <header class="hero" id="inicio">
   <div class="hero-header">
     <div class="wrap hero-nav-row">
+      <a class="hero-brand" href="#inicio">
+        <img src="assets/logo-rodrigo-camargo.png" alt="Rodrigo Camargo Arquitetura e Urbanismo" width="628" height="143">
+      </a>
       <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav id="nav" class="hero-nav" aria-label="Navegação principal">
         <a href="#inicio">Página inicial</a>
         <a href="#projetos">Projetos</a>
         <a href="#servicos">Serviços</a>
         <a href="#processo">Método</a>
-        <a href="#estudio">Estúdio</a>
+        <a href="#estudio">Sobre</a>
       </nav>
     </div>
   </div>
@@ -29,7 +32,7 @@
       <h1>Arquitetura para<br>o seu jeito de viver.</h1>
       <div class="hero-details">
         <p>Projetos que traduzem quem você é e integram arquitetura, lazer e natureza ao seu dia a dia.</p>
-        <a class="hero-contact" href="#contato">Vamos conversar <span aria-hidden="true">→</span></a>
+        <a class="site-button" href="#contato"><span>Vamos conversar</span><span class="site-button-icon" aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>
@@ -71,9 +74,9 @@
 <section class="wrap scope" id="servicos" aria-labelledby="scope-title">
   <div class="section-rule"><h2 id="scope-title">O que fazemos</h2></div>
   <ol class="scope-list">
-    <li><h3>Projetos de arquitetura</h3><p>Residências, comércios e espaços de lazer, do primeiro estudo à documentação para execução. O projeto parte da rotina de quem vai usar o espaço.</p><a class="text-action" href="#processo">Conheça o método</a></li>
-    <li id="servico-piscinas"><h3>Piscinas naturais e lagos ornamentais</h3><p>Projeto em planta e 3D, execução e paisagismo de borda. A forma, os materiais e a vegetação são pensados para integrar a água ao lugar.</p><a class="text-action" href="#contato">Converse sobre sua piscina</a></li>
-    <li><h3>Gerenciamento de obras</h3><p>Compatibilização dos projetos complementares e acompanhamento da execução conforme o escopo contratado.</p><a class="text-action" href="#contato">Converse sobre sua obra</a></li>
+    <li><h3>Projetos de arquitetura</h3><p>Residências, comércios e espaços de lazer, do primeiro estudo à documentação para execução. O projeto parte da rotina de quem vai usar o espaço.</p><a class="site-button" href="#processo"><span>Conheça o método</span><span class="site-button-icon" aria-hidden="true">→</span></a></li>
+    <li id="servico-piscinas"><h3>Piscinas naturais e lagos ornamentais</h3><p>Projeto em planta e 3D, execução e paisagismo de borda. A forma, os materiais e a vegetação são pensados para integrar a água ao lugar.</p><a class="site-button" href="#contato"><span>Converse sobre sua piscina</span><span class="site-button-icon" aria-hidden="true">→</span></a></li>
+    <li><h3>Gerenciamento de obras</h3><p>Compatibilização dos projetos complementares e acompanhamento da execução conforme o escopo contratado.</p><a class="site-button" href="#contato"><span>Converse sobre sua obra</span><span class="site-button-icon" aria-hidden="true">→</span></a></li>
   </ol>
 </section>
 
@@ -84,7 +87,7 @@
       <div class="feature-copy">
         <span class="feature-tag">Destaque</span>
         <h3>Casa Ville de France</h3>
-        <a class="feature-link" href="projetos/casa-ville-de-france.html" aria-label="Ver mais sobre Casa Ville de France">Ver mais <span class="feature-arrow" aria-hidden="true"></span></a>
+        <a class="site-button" href="projetos/casa-ville-de-france.html" aria-label="Ver mais sobre Casa Ville de France"><span>Ver mais</span><span class="site-button-icon" aria-hidden="true">→</span></a>
       </div>
     </article>
     <article class="feature-card" id="destaque-piscina">
@@ -92,7 +95,7 @@
       <div class="feature-copy">
         <span class="feature-tag">Destaque</span>
         <h3>Água integrada ao jardim</h3>
-        <a class="feature-link" href="projetos/agua-integrada-ao-jardim.html" aria-label="Ver mais sobre Água integrada ao jardim">Ver mais <span class="feature-arrow" aria-hidden="true"></span></a>
+        <a class="site-button" href="projetos/agua-integrada-ao-jardim.html" aria-label="Ver mais sobre Água integrada ao jardim"><span>Ver mais</span><span class="site-button-icon" aria-hidden="true">→</span></a>
       </div>
     </article>
     <article class="feature-card" id="destaque-lazer">
@@ -100,7 +103,7 @@
       <div class="feature-copy">
         <span class="feature-tag">Destaque</span>
         <h3>área gourmet, piscina e bem-estar</h3>
-        <a class="feature-link" href="projetos/area-gourmet-piscina-e-bem-estar.html" aria-label="Ver mais sobre área gourmet, piscina e bem-estar">Ver mais <span class="feature-arrow" aria-hidden="true"></span></a>
+        <a class="site-button" href="projetos/area-gourmet-piscina-e-bem-estar.html" aria-label="Ver mais sobre área gourmet, piscina e bem-estar"><span>Ver mais</span><span class="site-button-icon" aria-hidden="true">→</span></a>
       </div>
     </article>
   </div>
@@ -168,7 +171,7 @@
     <label for="nome">Seu nome</label><input id="nome" name="nome" autocomplete="name" required placeholder="Nome completo">
     <label for="tipo">Tipo de projeto</label><select id="tipo" name="tipo" required><option value="">Selecione um serviço</option><option>Projeto de arquitetura</option><option>Piscina natural ou lago ornamental</option><option>Gerenciamento de obra</option></select>
     <label for="ideia">Conte um pouco sobre a sua ideia</label><textarea id="ideia" name="ideia" rows="4" required placeholder="Cidade, terreno, ambientes e o que você imagina para o espaço"></textarea>
-    <button class="pill solid" type="submit">Baixar resumo do projeto</button><p id="status" role="status"></p>
+    <button class="site-button" type="submit"><span>Baixar resumo do projeto</span><span class="site-button-icon" aria-hidden="true">→</span></button><p id="status" role="status"></p>
   </form>
 </section>
 </main>
@@ -177,7 +180,7 @@
     <div class="footer-links">
       <div class="footer-identity">
         <a class="brand" href="#inicio"><span class="mark" aria-hidden="true"></span><span>Rodrigo Camargo<small>Arquitetura &amp; Urbanismo</small></span></a>
-        <a class="pill solid" href="#contato">Inicie seu projeto</a>
+        <a class="site-button" href="#contato"><span>Inicie seu projeto</span><span class="site-button-icon" aria-hidden="true">→</span></a>
       </div>
       <nav class="footer-nav" aria-label="Explore o site">
         <p>Explore</p>
@@ -186,7 +189,7 @@
         <a href="#feedbacks">Feedbacks</a>
       </nav>
       <nav class="footer-nav" aria-label="Informações do estúdio">
-        <p>Estúdio</p>
+        <p>Sobre</p>
         <a href="#estudio">Sobre Rodrigo</a>
         <a href="#servicos">Serviços</a>
       </nav>
