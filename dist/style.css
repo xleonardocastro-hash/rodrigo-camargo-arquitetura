@@ -482,3 +482,25 @@ main h2{
   .profile-card figure{min-height:360px}
   .method-visuals{margin-top:10px}
 }
+
+.feedback-testimonial{
+  width:min(100%,23rem);
+  margin:clamp(24px,4vw,52px) auto 0;
+}
+.feedback-testimonial video{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:720 / 1282;
+  border-radius:10px;
+  background:var(--night);
+}
+.feedback-testimonial video:focus-visible{
+  outline:3px solid var(--turquoise);
+  outline-offset:4px;
+}
+.feedback-testimonial figcaption{
+  border:0;
+  padding:15px 0 0;
+  font-weight:500;
+}
