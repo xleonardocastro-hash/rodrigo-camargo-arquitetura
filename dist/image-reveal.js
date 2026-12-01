@@ -1,6 +1,6 @@
 (() => {
-  const nativeTimeline = CSS.supports('animation-timeline', 'view(block 0% 33%)') &&
-    CSS.supports('animation-range', 'entry 0% entry 72%');
+  const nativeTimeline = CSS.supports('animation-timeline', 'view(block 0% -6%)') &&
+    CSS.supports('animation-range', 'entry 0% entry 52%');
   const motion = matchMedia('(prefers-reduced-motion: no-preference)');
   if (!motion.matches || !('IntersectionObserver' in window)) return;
 
@@ -13,8 +13,8 @@
       observer.unobserve(entry.target);
     }
   }, {
-    rootMargin: '0px 0px -' + Math.round(window.innerHeight * 0.28) + 'px 0px',
-    threshold: 0.1
+    rootMargin: '0px 0px ' + Math.round(window.innerHeight * 0.06) + 'px 0px',
+    threshold: 0.05
   });
 
   for (const image of images) {
