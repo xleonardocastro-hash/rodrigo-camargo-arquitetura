@@ -676,13 +676,6 @@ main h2{
     }
   }
 
-  @media(max-width:720px){
-    main .portfolio-tile img{
-      clip-path:none;
-      animation:none;
-    }
-  }
-
   .feature-copy h3,.feature-copy .site-button{
     transition:transform .28s cubic-bezier(.22,.62,.32,1);
   }

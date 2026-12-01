@@ -2,9 +2,9 @@
   const nativeTimeline = CSS.supports('animation-timeline', 'view(block 0% 33%)') &&
     CSS.supports('animation-range', 'entry 0% entry 72%');
   const motion = matchMedia('(prefers-reduced-motion: no-preference)');
-  if (!motion.matches || !('IntersectionObserver' in window)) return;
+  if (nativeTimeline || !motion.matches || !('IntersectionObserver' in window)) return;
 
-  const selector = nativeTimeline ? '.portfolio-tile img' : 'main img:not(.feedback-banner img)';
+  const selector = 'main img:not(.portfolio-tile img, .feedback-banner img)';
   const images = document.querySelectorAll(selector);
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
