@@ -16,25 +16,23 @@ document.addEventListener('keydown', event => {
   }
 });
 
+const whatsapp = document.querySelector('#whatsapp-contato');
+
 document.querySelector('#briefing').addEventListener('submit', event => {
   event.preventDefault();
   const data = new FormData(event.currentTarget);
-  const content = [
-    'Resumo do projeto para Rodrigo Camargo',
-    'Nome: ' + data.get('nome').trim(),
-    'Serviço: ' + data.get('tipo'),
+  const message = [
+    'Olá, Rodrigo! Gostaria de conversar sobre um projeto.',
     '',
+    'Nome: ' + data.get('nome').trim(),
+    'Tipo de projeto: ' + data.get('tipo'),
+    '',
+    'Ideia do projeto:',
     data.get('ideia').trim()
   ].join('\n');
-  const url = URL.createObjectURL(new Blob([content], { type: 'text/plain;charset=utf-8' }));
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = 'meu-projeto-rodrigo-camargo.txt';
-  document.body.append(link);
-  link.click();
-  link.remove();
-  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-  document.querySelector('#status').textContent = 'Resumo preparado para download.';
+  const conversation = new URL(whatsapp.href);
+  conversation.searchParams.set('text', message);
+  window.location.assign(conversation.href);
 });
 
 const hero = document.querySelector('.hero');

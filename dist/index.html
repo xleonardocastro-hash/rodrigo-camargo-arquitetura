@@ -18,12 +18,13 @@
       <a class="hero-brand" href="#inicio">
         <img src="assets/logo-rodrigo-camargo.png" alt="Rodrigo Camargo Arquitetura e Urbanismo" width="628" height="143">
       </a>
-      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <button class="menu" type="button" aria-label="Menu de navegação" aria-expanded="false" aria-controls="nav">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
       <nav id="nav" class="hero-nav" aria-label="Navegação principal">
         <a href="#inicio">Página inicial</a>
         <a href="#projetos">Projetos</a>
         <a href="#servicos">Serviços</a>
-        <a href="#processo">Método</a>
         <a href="#estudio">Sobre</a>
       </nav>
     </div>
@@ -34,7 +35,7 @@
       <h1>Arquitetura para<br>o seu jeito de viver.</h1>
       <div class="hero-details">
         <p>Projetos que traduzem quem você é e integram arquitetura, lazer e natureza ao seu dia a dia.</p>
-        <a class="site-button" href="#contato"><span>Vamos conversar</span><span class="site-button-icon" aria-hidden="true">→</span></a>
+        <a class="site-button" id="whatsapp-contato" href="https://wa.me/5514997151175"><span>Vamos conversar</span><span class="site-button-icon" aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>
@@ -168,12 +169,12 @@
   </div>
 </section>
 <section class="wrap contact" id="contato">
-  <div><p class="label">Seu projeto</p><h2>O que você quer<br><em>tirar do papel?</em></h2><p>Reúna as primeiras informações sobre o que você quer construir. Você pode baixar o resumo para usar na conversa com Rodrigo.</p></div>
-  <form id="briefing">
+  <div><p class="label">Seu projeto</p><h2>O que você quer<br><em>tirar do papel?</em></h2><p>Conte um pouco sobre o que você quer construir. Ao continuar, o WhatsApp abre com a mensagem pronta para você revisar e enviar ao Rodrigo.</p></div>
+  <form id="briefing" method="post">
     <label for="nome">Seu nome</label><input id="nome" name="nome" autocomplete="name" required placeholder="Nome completo">
     <label for="tipo">Tipo de projeto</label><select id="tipo" name="tipo" required><option value="">Selecione um serviço</option><option>Projeto de arquitetura</option><option>Piscina natural ou lago ornamental</option><option>Gerenciamento de obra</option></select>
     <label for="ideia">Conte um pouco sobre a sua ideia</label><textarea id="ideia" name="ideia" rows="4" required placeholder="Cidade, terreno, ambientes e o que você imagina para o espaço"></textarea>
-    <button class="site-button" type="submit"><span>Baixar resumo do projeto</span><span class="site-button-icon" aria-hidden="true">→</span></button><p id="status" role="status"></p>
+    <button class="site-button" type="submit"><span>Enviar pelo WhatsApp</span><span class="site-button-icon" aria-hidden="true">→</span></button>
   </form>
 </section>
 </main>
@@ -181,13 +182,13 @@
   <div class="wrap footer-shell">
     <div class="footer-links">
       <div class="footer-identity">
-        <a class="brand" href="#inicio"><span class="mark" aria-hidden="true"></span><span>Rodrigo Camargo<small>Arquitetura &amp; Urbanismo</small></span></a>
-        <a class="site-button" href="#contato"><span>Inicie seu projeto</span><span class="site-button-icon" aria-hidden="true">→</span></a>
+        <a class="footer-brand" href="#inicio">
+          <img src="assets/logo-rodrigo-rodape.png" alt="Rodrigo Camargo Arquitetura e Piscinas Naturais" width="628" height="143" loading="lazy">
+        </a>
       </div>
       <nav class="footer-nav" aria-label="Explore o site">
         <p>Explore</p>
         <a href="#projetos">Projetos</a>
-        <a href="#processo">Método</a>
         <a href="#feedbacks">Feedbacks</a>
       </nav>
       <nav class="footer-nav" aria-label="Informações do estúdio">
