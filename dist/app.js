@@ -35,7 +35,7 @@ document.querySelector('#briefing').addEventListener('submit', event => {
   window.location.assign(conversation.href);
 });
 
-const hero = document.querySelector('.hero');
+const parallaxSections = document.querySelectorAll('.hero, .feedback-banner');
 const motion = matchMedia('(prefers-reduced-motion: no-preference)');
 const mobileGallery = matchMedia('(max-width: 720px) and (min-height: 400px) and (prefers-reduced-motion: no-preference)');
 const gallery = document.querySelector('.portfolio-scroll');
@@ -90,17 +90,21 @@ galleryStrip.addEventListener('focusin', event => {
   window.scrollTo({ top: start + index * galleryStrip.clientWidth, behavior: 'instant' });
 });
 
+function updateParallax(section) {
+  if (motion.matches) {
+    const position = section.getBoundingClientRect();
+    const distance = Math.min(Math.max(-position.top, 0), position.height);
+    section.style.setProperty('--parallax-offset', distance * 0.13 + 'px');
+    section.style.setProperty('--parallax-scale', 1 + distance / position.height * 0.08);
+  } else {
+    section.style.removeProperty('--parallax-offset');
+    section.style.removeProperty('--parallax-scale');
+  }
+}
+
 function renderMotion() {
   frame = 0;
-  if (motion.matches) {
-    const position = hero.getBoundingClientRect();
-    const distance = Math.min(Math.max(-position.top, 0), position.height);
-    hero.style.setProperty('--hero-offset', distance * 0.13 + 'px');
-    hero.style.setProperty('--hero-scale', 1 + distance / position.height * 0.08);
-  } else {
-    hero.style.removeProperty('--hero-offset');
-    hero.style.removeProperty('--hero-scale');
-  }
+  parallaxSections.forEach(updateParallax);
   updateGallery();
   updateMethod();
 }
