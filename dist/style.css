@@ -585,8 +585,8 @@ main h2{
   text-transform:uppercase;
 }
 .site-button>span:first-child{padding-block:8px}
-.hero-details .site-button,.feature-copy .site-button{background:#101d1aab}
-.site-button:hover,.hero-details .site-button:hover,.feature-copy .site-button:hover{
+.hero-details .site-button{background:#101d1aab}
+.site-button:hover,.hero-details .site-button:hover{
   background:#29463e;
   text-decoration:none;
 }
@@ -601,6 +601,18 @@ main h2{
   font-size:1.35rem;
   letter-spacing:0;
 }
+.feature-copy .site-button,.feature-copy .site-button:hover{
+  gap:12px;
+  padding:0;
+  border:0;
+  background:transparent;
+}
+.feature-copy .site-button-icon{
+  flex-basis:auto;
+  color:inherit;
+  background:transparent;
+}
+
 
 .text-reveal-content{
   display:block;
